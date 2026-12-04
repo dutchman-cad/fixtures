@@ -2,7 +2,7 @@
 
 We're building open, clean-room readers for native CAD files ([cadmpeg](https://github.com/cadmpeg/cadmpeg) and [SolidCraft](https://github.com/tangency-labs/solidcraft), used by [Dutchman](https://github.com/dutchman-cad/dutchman)). To test them we need small, known files made in the real apps: a block, a fillet, a flange, two parts with a mate, and a drawing of a part, each changing one thing at a time. Volunteers make them from short recipes, and every file helps.
 
-**Portal:** https://fixtures.tailb5574c.ts.net/
+**Portal:** https://fixtures.dutchmancad.xyz/
 **Community:** [Dutchman CAD on Discord](https://discord.gg/yTcseBEdeu)
 
 ## How it works
@@ -20,13 +20,13 @@ We're building open, clean-room readers for native CAD files ([cadmpeg](https://
 
 ## Programs
 
-You can make the recipes by hand or with a builder in **Fusion** (a current installation), **Inventor** (2016 or newer), **SolidWorks** (2018 or newer), **Creo**, **CATIA**, **NX**, **Solid Edge**, **Alibre Design**, and **Onshape**. The portal shows which program versions are wanted.
+You can make the recipes by hand or with a builder in **Fusion** (a current installation), **Inventor** (2016 or newer), **SolidWorks** (2018 or newer), **Creo** (4.0 to 13), **CATIA** (V5 file releases 2012 to 2026), **NX** (12 to 2506), **Solid Edge** (2019 to 2026), **Alibre Design** (23 to 28), and **Onshape**. The portal shows which of those versions are wanted most.
 
 Drawings are wanted too: Fusion, Inventor, and SolidWorks drawings each have their own recipes, from a single view to two sheets with views at three scales and dimensions. Each drawing is sent with a DXF of its sheets; a PDF is welcome but optional.
 
 We generate the FreeCAD sets ourselves with FreeCAD 1.0 or newer. Volunteers never need to make them. The sets for FreeCAD 0.21.2, 1.0.2, and 1.1.4 (parts, sheet metal, history recipes, FreeCAD-only recipes, and, from 1.0, assemblies) are [free to download (CC0)](https://github.com/dutchman-cad/fixtures/releases).
 
-**Fixture Builders** make a whole set inside the program in one run: <https://fixtures.dutchmancad.xyz/builders/>. Help script a program we can't run ourselves, starting with Creo (Creo.JS): see [builders/](builders/).
+**Fixture Builders** for Fusion, Inventor, SolidWorks, and Solid Edge make a whole set inside the program in one run: <https://fixtures.dutchmancad.xyz/builders/>. Help script a program we can't run ourselves, starting with Creo (Creo.JS): see [builders/](builders/).
 
 Use something else? Tell us in [Discord](https://discord.gg/yTcseBEdeu) which program and year, and we'll add recipes for it.
 
@@ -52,4 +52,4 @@ Public (CC0) pairs are checked on GitHub's own runners, with the same tools and 
 
 ## Help
 
-Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet (PDF) is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.
+Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet is at <https://fixtures.dutchmancad.xyz/booklet.pdf> (PDF) and is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.

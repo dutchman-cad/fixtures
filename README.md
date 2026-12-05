@@ -20,13 +20,13 @@ We're building open, clean-room readers for native CAD files ([cadmpeg](https://
 
 ## Programs
 
-You can make the recipes by hand or with a builder in **Fusion** (a current installation), **Inventor** (2016 or newer), **SolidWorks** (2018 or newer), **Creo** (4.0 to 13), **CATIA** (V5 file releases 2012 to 2026), **NX** (12 to 2506), **Solid Edge** (2019 to 2026), **Alibre Design** (23 to 28), and **Onshape**. The portal shows which of those versions are wanted most.
+Our **Fixture Builders** make the recipes inside each program, so nobody has to draw them by hand where a program can be scripted. We run the **Onshape** and **FreeCAD** builders ourselves. For programs we can't run here, volunteers run our builder: **Fusion** (a current installation), **Inventor** (2016 or newer), **SolidWorks** (2018 or newer), **Solid Edge** (2019 to 2026), and **Alibre Design** (23 to 28): <https://fixtures.dutchmancad.xyz/builders/>. The **Creo** (4.0 to 13) kit, the **NX** (12 to 2506) builder and a **CATIA** (V5 file releases 2012 to 2026) builder are still growing; until they cover a recipe, it can be made by hand from the booklet. The portal shows which programs and versions are wanted most.
 
 Drawings are wanted too: Fusion, Inventor, and SolidWorks drawings each have their own recipes, from a single view to two sheets with views at three scales and dimensions. Each drawing is sent with a DXF of its sheets; a PDF is welcome but optional.
 
 We generate the FreeCAD sets ourselves with FreeCAD 1.0 or newer. Volunteers never need to make them. The sets for FreeCAD 0.21.2, 1.0.2, and 1.1.4 (parts, sheet metal, history recipes, FreeCAD-only recipes, and, from 1.0, assemblies) are [free to download (CC0)](https://github.com/dutchman-cad/fixtures/releases).
 
-**Fixture Builders** for Fusion, Inventor, SolidWorks, and Solid Edge make a whole set inside the program in one run: <https://fixtures.dutchmancad.xyz/builders/>. Help script a program we can't run ourselves, starting with Creo (Creo.JS): see [builders/](builders/).
+Each builder makes a whole set inside the program in one run. Help script a program we can't run ourselves (Creo.JS, NX Open, CATIA automation): see [builders/](builders/).
 
 Use something else? Tell us in [Discord](https://discord.gg/yTcseBEdeu) which program and year, and we'll add recipes for it.
 

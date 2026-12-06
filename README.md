@@ -20,7 +20,20 @@ We're building open, clean-room readers for native CAD files ([cadmpeg](https://
 
 ## Programs
 
-Our **Fixture Builders** make the recipes inside each program, so nobody has to draw them by hand where a program can be scripted. We run the **Onshape** and **FreeCAD** builders ourselves. For programs we can't run here, volunteers run our builder: **Fusion** (a current installation), **Inventor** (2016 or newer), **SolidWorks** (2018 or newer), **Solid Edge** (2019 to 2026), and **Alibre Design** (23 to 28): <https://fixtures.dutchmancad.xyz/builders/>. The **Creo** (4.0 to 13) kit, the **NX** (12 to 2506) builder and a **CATIA** (V5 file releases 2012 to 2026) builder are still growing; until they cover a recipe, it can be made by hand from the booklet. The portal shows which programs and versions are wanted most.
+Our **Fixture Builders** make the recipes inside each program, so nobody has to draw them by hand where a program can be scripted. We run the standard **Onshape** and **FreeCAD** sets ourselves; volunteers can still send their own Onshape designs.
+
+For programs we can't run here, volunteers run a builder from <https://fixtures.dutchmancad.xyz/builders/>. Each builder needs a particular version:
+
+- **Fusion**: a current installation
+- **Inventor**: 2016 or newer
+- **SolidWorks**: 2024 or newer (tested on 2026); a separate **SOLIDWORKS CAM** kit runs on 2018 or newer with SOLIDWORKS CAM
+- **Solid Edge**: 2026
+- **Alibre Design**: 28 (tested on Expert 28.1.1)
+- **NX**: 2412 or newer; it covers part of the recipes and has not yet been checked on a real NX run
+- **Creo**: a Creo.JS kit with the steps and expected values for every Creo fixture, and a checker that measures and packs the files you make
+- **CATIA**: no builder yet
+
+Files are wanted from more versions than the builders run on: Creo 4.0 to 13, CATIA V5 file releases 2012 to 2026, NX 12 to 2506, Solid Edge 2019 to 2026, Alibre Design 23 to 28, and older Inventor and SolidWorks releases. Where no builder runs on your version, or a builder doesn't cover a recipe yet, make it by hand from the booklet. You only need one of these programs to help. The portal shows which programs and versions are wanted most.
 
 Drawings are wanted too: Fusion, Inventor, and SolidWorks drawings each have their own recipes, from a single view to two sheets with views at three scales and dimensions. Each drawing is sent with a DXF of its sheets; a PDF is welcome but optional.
 
@@ -52,4 +65,4 @@ Public (CC0) pairs are checked on GitHub's own runners, with the same tools and 
 
 ## Help
 
-Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet is at <https://fixtures.dutchmancad.xyz/booklet.pdf> (PDF) and is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.
+Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet, v1.87, is at <https://fixtures.dutchmancad.xyz/booklet.pdf> (PDF) and is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.

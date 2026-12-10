@@ -45,7 +45,7 @@ Use something else? Tell us in [Discord](https://discord.gg/yTcseBEdeu) which pr
 
 ## Want to help us improve?
 
-Send us a design of your own in any CAD format. Send files up to 10 MiB to Dutchy in a DM on [Discord](https://discord.gg/yTcseBEdeu). For bigger files, type **/upload** in the DM or the server. Dutchy DMs you a private upload link for files up to 500 MB. You can also upload through **Your own files** in the portal.
+Send us a design of your own in any CAD format. Send files up to 10 MiB to Dutchy in a DM on [Discord](https://discord.gg/yTcseBEdeu). For bigger files, type **/upload** in the DM or the server. Dutchy DMs you a private upload link for files up to 500 MB. Volunteers can also upload through **Your own files** on their private portal page: open your personal portal link, or type **/volunteer** to get one (it comes by DM).
 
 Any CAD format is welcome. If we don't recognise a file, we ask which program made it. A STEP export is helpful but optional.
 
@@ -65,4 +65,4 @@ Public (CC0) pairs are checked on GitHub's own runners, with the same tools and 
 
 ## Help
 
-Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet, v1.88, is at <https://fixtures.dutchmancad.xyz/booklet.pdf> (PDF) and is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.
+Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet, v1.90, is at <https://fixtures.dutchmancad.xyz/booklet.pdf> (PDF) and is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.

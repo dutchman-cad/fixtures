@@ -65,4 +65,4 @@ Public (CC0) pairs are checked on GitHub's own runners, with the same tools and 
 
 ## Help
 
-Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet, v1.90, is at <https://fixtures.dutchmancad.xyz/booklet.pdf> (PDF) and is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.
+Ask anything in the [Dutchman CAD Discord](https://discord.gg/yTcseBEdeu), or use the team chat inside the portal. The current booklet, v1.95 (2026-12-15), is at <https://fixtures.dutchmancad.xyz/booklet.pdf> (PDF) and is linked from the portal. Already helping and lost your link? Ask in Discord for a new one.
